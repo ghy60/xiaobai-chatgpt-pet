@@ -1,4 +1,4 @@
-"""Build Xiaobai's nine-state ChatGPT Pets sprite sheet from the pinned GIFs."""
+"""Build a nine-state Line Dog sprite sheet for ChatGPT Pets from pinned GIFs."""
 
 import argparse
 import hashlib
@@ -14,6 +14,7 @@ CELL_WIDTH, CELL_HEIGHT = 192, 208
 COLUMNS = 8
 BASELINE = 191
 FRAME_COUNTS = (6, 8, 8, 4, 5, 8, 6, 6, 6)
+RECIPES = {"xiaobai": "actions.json", "golden": "actions-golden.json"}
 
 
 def read_source(row, upstream, assets_dir):
@@ -57,8 +58,8 @@ def compose_row(data, row):
     return cells
 
 
-def build(assets_dir, output_dir):
-    recipe = json.loads(Path(__file__).with_name("actions.json").read_text(encoding="utf-8"))
+def build(assets_dir, output_dir, pet="xiaobai"):
+    recipe = json.loads(Path(__file__).with_name(RECIPES[pet]).read_text(encoding="utf-8"))
     rows = recipe["actions"]
     if tuple(len(row["frames"]) for row in rows) != FRAME_COUNTS:
         raise ValueError("The pet needs 57 frames across its nine states.")
@@ -98,7 +99,9 @@ def build(assets_dir, output_dir):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--pet", choices=RECIPES, default="xiaobai", help="Pet to build (default: xiaobai)")
     parser.add_argument("--assets-dir", type=Path, help="Local copy of the upstream assets/gif directory")
-    parser.add_argument("--output-dir", type=Path, default=Path("dist"))
+    parser.add_argument("--output-dir", type=Path, help="Override the pet's default output directory")
     args = parser.parse_args()
-    build(args.assets_dir, args.output_dir)
+    default_output = Path("dist") if args.pet == "xiaobai" else Path("dist") / args.pet
+    build(args.assets_dir, args.output_dir or default_output, args.pet)
