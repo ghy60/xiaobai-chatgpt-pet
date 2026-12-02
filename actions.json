@@ -1,29 +1,29 @@
 {
   "source_base": "https://raw.githubusercontent.com/ZYC99/line-dog-desktop-pet/317bdd7f7588d36f55f4048b2ea9ae1de303dfa3/assets/gif",
-  "rgba_sha256": "de0788c0c9b6ee49b09f4cbf7e5a687f6242220a43a39666c0a317314d60ec69",
+  "rgba_sha256": "97cdefa3aa6e71310cb555685f75c935316e1b2ec5f2daeb72b751e1930b9771",
   "actions": [
     {
       "state": "idle",
-      "file": "idle/idle_02.gif",
-      "sha256": "19954036592a0cb51adb69ac706f0a719e1e46585d3223f59f6c2751979613cd",
-      "frames": [0, 1, 3, 4, 6, 8],
-      "fit": [146, 123],
+      "file": "play/play_01.gif",
+      "sha256": "011d98834bae86f263642c4412bf8f2e77e4ece507250c0ee129a75a0712f3ad",
+      "frames": [13, 1, 4, 7, 10, 12],
+      "fit": [176, 161],
       "durations_ms": [280, 110, 110, 140, 140, 320]
     },
     {
       "state": "running-right",
-      "file": "walk/walk_07.gif",
-      "sha256": "ecb98c130e3afb303843fc532bff0932151e816947e2e7a639ae58a380450d63",
-      "frames": [0, 3, 6, 9, 12, 15, 18, 21],
-      "fit": [171, 128],
+      "file": "walk/walk_01.gif",
+      "sha256": "3d2fe54c30866a584178e5d7c8559e84977c45002a41830da22f9cb897432058",
+      "frames": [0, 2, 3, 5, 7, 9, 10, 12],
+      "fit": [172, 149],
       "durations_ms": [120, 120, 120, 120, 120, 120, 120, 220]
     },
     {
       "state": "running-left",
-      "file": "walk/walk_08.gif",
-      "sha256": "bc7de260eeacb3dbf2cd5b615af4dbdbe61c3603b84eb5c4dc29796b0bad966a",
-      "frames": [0, 3, 6, 9, 12, 15, 18, 21],
-      "fit": [171, 128],
+      "file": "walk/walk_02.gif",
+      "sha256": "b0e64a13acb6b1006e3fb529fcfb07eb6941ab6aa7b05dfaf8235e7f94fc5c2b",
+      "frames": [0, 2, 3, 5, 7, 9, 10, 12],
+      "fit": [172, 149],
       "durations_ms": [120, 120, 120, 120, 120, 120, 120, 220]
     },
     {
