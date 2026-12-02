@@ -1,0 +1,78 @@
+{
+  "source_base": "https://raw.githubusercontent.com/ZYC99/line-dog-desktop-pet/317bdd7f7588d36f55f4048b2ea9ae1de303dfa3/assets/gif",
+  "rgba_sha256": "de0788c0c9b6ee49b09f4cbf7e5a687f6242220a43a39666c0a317314d60ec69",
+  "actions": [
+    {
+      "state": "idle",
+      "file": "idle/idle_02.gif",
+      "sha256": "19954036592a0cb51adb69ac706f0a719e1e46585d3223f59f6c2751979613cd",
+      "frames": [0, 1, 3, 4, 6, 8],
+      "fit": [146, 123],
+      "durations_ms": [280, 110, 110, 140, 140, 320]
+    },
+    {
+      "state": "running-right",
+      "file": "walk/walk_07.gif",
+      "sha256": "ecb98c130e3afb303843fc532bff0932151e816947e2e7a639ae58a380450d63",
+      "frames": [0, 3, 6, 9, 12, 15, 18, 21],
+      "fit": [171, 128],
+      "durations_ms": [120, 120, 120, 120, 120, 120, 120, 220]
+    },
+    {
+      "state": "running-left",
+      "file": "walk/walk_08.gif",
+      "sha256": "bc7de260eeacb3dbf2cd5b615af4dbdbe61c3603b84eb5c4dc29796b0bad966a",
+      "frames": [0, 3, 6, 9, 12, 15, 18, 21],
+      "fit": [171, 128],
+      "durations_ms": [120, 120, 120, 120, 120, 120, 120, 220]
+    },
+    {
+      "state": "waving",
+      "file": "greet/greet_07.gif",
+      "sha256": "cf17e1c9eecaa88516ce6ced05b1583ab2ad7982a437434bd667b4193977f171",
+      "frames": [0, 2, 5, 9],
+      "fit": [144, 155],
+      "durations_ms": [140, 140, 140, 280]
+    },
+    {
+      "state": "jumping",
+      "file": "jump/jump_01.gif",
+      "sha256": "e2a771d37dc77ca0dcc07254ed3b7cc3d50e43f3ab2bb8cdf91e06673e3eaeeb",
+      "frames": [4, 6, 10, 12, 14],
+      "fit": [143, 168],
+      "durations_ms": [140, 140, 140, 140, 280]
+    },
+    {
+      "state": "failed",
+      "file": "angry/angry_03.gif",
+      "sha256": "e0e33609a38266f6961caca952388ad6ea3a27a4e75a46c8a3d35564f3a5d7d8",
+      "frames": [0, 1, 2, 3, 4, 5, 6, 7],
+      "fit": [161, 145],
+      "durations_ms": [140, 140, 140, 140, 140, 140, 140, 240]
+    },
+    {
+      "state": "waiting",
+      "file": "happy/happy_11.gif",
+      "sha256": "f5d79861dcf252ab330527ff3a76a9534aba802caefff5c7d64333c923c8e283",
+      "frames": [0, 1, 2, 3, 4, 5],
+      "fit": [141, 146],
+      "durations_ms": [150, 150, 150, 150, 150, 260]
+    },
+    {
+      "state": "running",
+      "file": "work/work_01.gif",
+      "sha256": "c9f94d0555d78b2ba37c12247e760cfb5bf2dd98a0d428ce023c82f7d547ff23",
+      "frames": [0, 3, 6, 9, 12, 15],
+      "fit": [166, 137],
+      "durations_ms": [120, 120, 120, 120, 120, 220]
+    },
+    {
+      "state": "review",
+      "file": "work/work_03.gif",
+      "sha256": "091175b5575e65cdd17a81547d84af26317e9d9d02cb43902f5e7e65c9f94f1c",
+      "frames": [0, 2, 5, 7, 10, 12],
+      "fit": [177, 129],
+      "durations_ms": [150, 150, 150, 150, 150, 280]
+    }
+  ]
+}
